@@ -1,0 +1,23 @@
+# booking-rules
+
+A small rules library used by the front desk. No dependencies: Node runs it
+directly.
+
+```bash
+node --version   # 20 or newer
+npm test
+```
+
+## Rules
+
+- Stays are half-open: `[check_in, check_out)`. A checkout day is free for the
+  next guest.
+- Tax is calculated on the stay subtotal.
+- Totals are rounded to the nearest cent.
+
+## Layout
+
+- `src/stay.mjs` — date ranges
+- `src/pricing.mjs` — quoting
+- `src/report.mjs` — money formatting
+- `test/` — behaviour tests
