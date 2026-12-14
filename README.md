@@ -14,6 +14,7 @@ npm test
   next guest.
 - Tax is calculated on the stay subtotal.
 - Totals are rounded to the nearest cent.
+- Loyalty discounts apply to the subtotal before tax.
 
 ## Layout
 

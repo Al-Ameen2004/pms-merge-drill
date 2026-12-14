@@ -8,6 +8,10 @@ export function overlaps(a, b) {
   return a.from < b.to && b.from < a.to
 }
 
+export function isSameDayTurnaround(a, b) {
+  return a.to === b.from || b.to === a.from
+}
+
 export function nights(stay) {
   return Math.round(toDay(stay.to) - toDay(stay.from))
 }
